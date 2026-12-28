@@ -1,0 +1,6 @@
+{
+  "name": "Riverbug Kiulu",
+  "description": "Riverside rafting, camping, traditional Dusun village activities, and team building at Traverse Adventure Centre in Kiulu, Sabah, Malaysia.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
